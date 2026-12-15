@@ -714,6 +714,29 @@ img,svg{max-width:100%}
  .hero .heroChar{opacity:.6!important;height:64%;right:-14%;animation:none!important}
 }
 @media(max-width:640px){.dash{grid-template-rows:1fr 1fr auto}}
+/* ===== round 3: spacing, brackets, cover ===== */
+@media(min-width:761px){
+ .slide:not(.hero){min-height:auto;padding-top:112px;padding-bottom:100px}
+ .slide::before{top:80px}
+ .slide::after{bottom:60px}
+}
+@media(min-width:1025px){
+ .hero{padding-bottom:150px}
+ .hero .heroChar{height:min(77.9%,calc(100% - 230px));bottom:74px;right:calc(40px + 5%)}
+}
+@media(max-width:760px){
+ .slide:not(.hero){padding:62px 16px 52px}
+ .slide::before{top:56px;right:14px}
+ .slide::after{bottom:14px;left:14px}
+ .slide .ey{max-width:calc(100% - 34px)}
+ .hero{min-height:auto;padding:70px 18px 52px}
+ .hero .tb{margin-top:0;padding-top:26px}
+ .hero .heroChar{margin:26px auto 0}
+}
+@media(max-width:760px) and (max-height:720px){
+ .hero .tb{padding-top:20px}
+ .hero .heroChar{margin-top:22px}
+}
 </style>
 </head>
 <body>
